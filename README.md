@@ -986,3 +986,10 @@ One important challenge: Delete one backend Pod while sending requests to the ba
 
 That exercise will help you understand how these concepts work together in a real production-style deployment. 🚀
 
+
+
+Pin
+
+8199
+1429
+
